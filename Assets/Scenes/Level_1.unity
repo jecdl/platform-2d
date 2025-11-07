@@ -145,11 +145,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4852316507353963714, guid: f6cde99ccf4ab3954906f936020c2e51, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.28436
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 4852316507353963714, guid: f6cde99ccf4ab3954906f936020c2e51, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.45
       objectReference: {fileID: 0}
     - target: {fileID: 4852316507353963714, guid: f6cde99ccf4ab3954906f936020c2e51, type: 3}
       propertyPath: m_LocalPosition.z
@@ -214,7 +214,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3845633901824243803, guid: 65d0147810cd1f02dbc149ee4f8c7659, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1
+      value: -0.6
       objectReference: {fileID: 0}
     - target: {fileID: 3845633901824243803, guid: 65d0147810cd1f02dbc149ee4f8c7659, type: 3}
       propertyPath: m_LocalPosition.z
@@ -282,7 +282,7 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 517859774}
   m_Enabled: 1
-  m_CellSize: {x: 1, y: 1, z: 0}
+  m_CellSize: {x: 0.3, y: 0.3, z: 0}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
@@ -296,7 +296,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 3.32, y: 3.32, z: 3.32}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1044485545}
@@ -1892,11 +1892,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2278941510366614100, guid: 3806b632d26c29dccb1f6270de53856d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 2278941510366614100, guid: 3806b632d26c29dccb1f6270de53856d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1
+      value: -0.6
       objectReference: {fileID: 0}
     - target: {fileID: 2278941510366614100, guid: 3806b632d26c29dccb1f6270de53856d, type: 3}
       propertyPath: m_LocalPosition.z
